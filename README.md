@@ -1,22 +1,22 @@
 <!--
   Profile README for @aryan2135
-  Focus: AI engineering, data engineering, and backend/product development.
+  Focus: AI engineering, data science, data engineering, and full-stack systems.
 -->
 
 <div align="center">
 
-  <img src="./assets/profile-banner.svg" alt="Aryan Dongre — AI Engineering and Data Engineering" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Aryan Dongre — AI, Data Science, Data Engineering and Full-Stack Systems" width="100%" />
 
   <h1>Hey, I'm Aryan Dongre 👋</h1>
 
   <p>
-    <strong>AI Engineer · Data Engineer · Backend Developer</strong>
+    <strong>AI Engineer · Data Engineer · Data Scientist · Full-Stack Developer</strong>
   </p>
 
   <p>
     Bachelor's student at IIT Kharagpur
     <br />
-    Building intelligent applications, reliable data pipelines, and useful products.
+    Building intelligent applications, data-driven solutions, and end-to-end software systems.
   </p>
 
   <p>
@@ -34,29 +34,44 @@
 
 ## About
 
-I work across AI, data, and backend engineering — taking raw data and real-world problems and turning them into useful systems. My interests include agentic AI, machine learning, retrieval systems, data pipelines, analytics, and production-oriented application development.
+I work across AI engineering, data science, data engineering, and full-stack development — turning raw data and real-world problems into useful, end-to-end systems. I enjoy moving between experimentation, model building, data workflows, APIs, and user-facing applications.
 
-- **AI Engineering:** building ML workflows, agentic applications, RAG systems, evaluation pipelines, and model-serving integrations.
-- **Data Engineering & Analytics:** working with SQL, ETL automation, data preparation, dimensional models, feature engineering, and KPI dashboards.
-- **Backend Engineering:** developing APIs, authentication flows, database-backed services, and deployment workflows.
-- **Product Building:** co-building practical tools and platforms, with attention to user workflows and reliability.
-
+- **AI Engineering:** building ML-powered applications, agentic workflows, RAG systems, evaluation pipelines, and model-serving integrations.
+- **Data Science:** exploring data, testing hypotheses, engineering features, training predictive models, and evaluating results.
+- **Data Engineering:** developing SQL/ETL workflows, preparing reliable datasets, designing analytical data models, and supporting reporting pipelines.
+- **Full-Stack Systems:** building complete applications across frontend, backend, APIs, databases, authentication, and deployment.
+  
 ## What I build
 
-### AI & Machine Learning
+### AI Engineering
 
-- Machine learning workflows using **scikit-learn, XGBoost, LightGBM, and TensorFlow**.
 - Agentic systems and RAG workflows using **LangGraph, LangChain, embeddings, reranking, and vector databases**.
+- ML-powered applications using **scikit-learn, XGBoost, LightGBM, and TensorFlow**.
 - Retrieval and answer evaluation using **Qdrant, BM25, cross-encoders, and Ragas**.
-- Applied model serving and optimization using tools such as **ONNX Runtime and Redis**.
+- Model-serving and inference optimization using tools such as **ONNX Runtime and Redis**.
+
+### Data Science
+
+- Exploratory data analysis, statistical testing, and data-driven problem solving.
+- Feature engineering, regression, classification, clustering, and model selection.
+- Model evaluation, validation, error analysis, and interpretable outputs.
+- Working with Python's data ecosystem: **Pandas, NumPy, SciPy, Matplotlib, and scikit-learn**.
 
 ### Data Engineering & Analytics
 
-- **SQL and ETL:** building repeatable data extraction, transformation, and loading workflows.
+- **SQL and ETL:** repeatable data extraction, transformation, validation, and loading workflows.
 - **Data modeling:** dimensional modeling and Star Schema design for reporting and analysis.
-- **Data processing:** Python, Pandas, NumPy, data cleaning, feature engineering, and validation.
+- **Data processing:** dataset preparation, data cleaning, feature pipelines, and analytics-ready data.
 - **Business intelligence:** Power BI dashboards, DAX, KPI tracking, and operational reporting.
-- **ML data workflows:** dataset preparation, ingestion, evaluation, and experiment tracking.
+- **ML data workflows:** ingestion, experiment tracking, and evaluation datasets.
+
+### Full-Stack Systems
+
+- Building frontend experiences with **React, TypeScript, Vite, and Next.js**.
+- Developing backend services and APIs with **FastAPI, Node.js, and Express**.
+- Working with **MongoDB, PostgreSQL, and Redis** for application data and caching.
+- Integrating authentication, third-party services, real-time features, and deployment workflows.
+- Connecting AI and data capabilities to usable end-to-end products.
 
 ## Featured projects
 
@@ -85,14 +100,17 @@ More public work: [Azad Hall Website](https://github.com/aryan2135/Azad-Hall-Web
 
 ## Technical skills
 
-**AI & Machine Learning**  
+**AI Engineering & Machine Learning**  
 Python · scikit-learn · XGBoost · LightGBM · TensorFlow · Hugging Face · LangGraph · LangChain · RAG · Embeddings · Vector Databases · Ragas · Model Evaluation
 
-**Data Engineering & Analytics**  
-SQL · Pandas · NumPy · ETL · Data Modeling · Star Schema · Feature Engineering · Power BI · DAX · Excel
+**Data Science**  
+Exploratory Data Analysis · Statistical Testing · Feature Engineering · Regression · Classification · Clustering · Model Validation · SciPy · Pandas · NumPy · Matplotlib
 
-**Backend & Development**  
-FastAPI · Node.js · Express · React · TypeScript · MongoDB · PostgreSQL · Docker · Git · Redis · ONNX Runtime
+**Data Engineering & Analytics**  
+SQL · ETL · Data Processing · Data Modeling · Star Schema · Power BI · DAX · Excel · Experiment Tracking
+
+**Full-Stack & Backend Systems**  
+React · TypeScript · Next.js · FastAPI · Node.js · Express · MongoDB · PostgreSQL · Redis · REST APIs · Authentication · Docker · Git
 
 ## GitHub activity
 
@@ -110,5 +128,5 @@ FastAPI · Node.js · Express · React · TypeScript · MongoDB · PostgreSQL ·
 ---
 
 <div align="center">
-  <sub>Learning continuously. Building with data. Engineering useful AI.</sub>
+  <sub>Learning continuously. Building with data. Engineering useful AI and full-stack systems.</sub>
 </div>
