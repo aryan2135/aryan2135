@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Aryan Dongre — AI, ML, Backend and Product Engineering</title>
-  <desc id="desc">A dark navy abstract banner with subtle violet and teal gradients and geometric network accents.</desc>
+  <title id="title">Aryan Dongre — AI Engineering and Data Engineering</title>
+  <desc id="desc">A dark navy abstract banner with violet and teal gradients and geometric network accents.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1020"/>
@@ -34,9 +34,9 @@
     <circle cx="1130" cy="142" r="4"/><circle cx="1070" cy="244" r="4"/><circle cx="940" cy="226" r="4"/>
   </g>
   <g fill="#e5e7eb" font-family="Inter,Segoe UI,Arial,sans-serif">
-    <text x="78" y="125" font-size="19" letter-spacing="5" fill="#a5b4fc">ENGINEERING • AI • PRODUCT</text>
+    <text x="78" y="125" font-size="19" letter-spacing="3.5" fill="#a5b4fc">AI ENGINEERING • DATA ENGINEERING</text>
     <text x="74" y="190" font-size="58" font-weight="700" letter-spacing="-1.5">Aryan Dongre</text>
-    <text x="78" y="232" font-size="20" fill="#cbd5e1" letter-spacing=".4">Building intelligent systems and useful software.</text>
+    <text x="78" y="232" font-size="20" fill="#cbd5e1" letter-spacing=".4">Building intelligent systems and data-driven products.</text>
   </g>
   <rect x="78" y="261" width="112" height="4" rx="2" fill="#8b5cf6"/>
   <rect x="198" y="261" width="58" height="4" rx="2" fill="#22d3ee" opacity=".8"/>
